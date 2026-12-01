@@ -67,7 +67,7 @@ int writefile(char* fname, Device_t* devices, int size) {
         return 0;
     }
 
-    for (int i = 0; i < size; i++) { // цикл по всем записям
+    for (int i = 0; i < size; i++) {
         fprintf(out, " Название:%20s ; Бренд:%20s ; Тип:%15s ; Год:%4d ; Цена:%.2lf ; Гарантия:%d\n",
             devices[i].name,
             devices[i].brand,
